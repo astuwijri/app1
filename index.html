@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>منيو المطعم</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Amiri:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <p class="hero-eyebrow">أهلاً وسهلاً</p>
+      <h1 class="hero-title">مطعم الأصالة</h1>
+      <p class="hero-subtitle">نكهات أصيلة من قلب المطبخ العربي</p>
+    </div>
+  </header>
+
+  <nav class="categories" aria-label="أقسام المنيو">
+    <button class="category-btn active" data-category="all">الكل</button>
+    <button class="category-btn" data-category="starters">المقبلات</button>
+    <button class="category-btn" data-category="mains">الأطباق الرئيسية</button>
+    <button class="category-btn" data-category="grills">المشاوي</button>
+    <button class="category-btn" data-category="desserts">الحلويات</button>
+    <button class="category-btn" data-category="drinks">المشروبات</button>
+  </nav>
+
+  <main class="menu">
+    <section class="menu-section" data-category="starters">
+      <h2 class="section-title">المقبلات</h2>
+      <div class="items-grid">
+        <article class="item">
+          <div class="item-head">
+            <h3>حمص بالطحينة</h3>
+            <span class="price">١٨ ر.س</span>
+          </div>
+          <p class="desc">حمص ناعم مع زيت الزيتون البكر والصنوبر المحمص.</p>
+        </article>
+        <article class="item">
+          <div class="item-head">
+            <h3>متبل باذنجان</h3>
+            <span class="price">٢٠ ر.س</span>
+          </div>
+          <p class="desc">باذنجان مشوي على الفحم مع الطحينة والليمون.</p>
+        </article>
+        <article class="item">
+          <div class="item-head">
+            <h3>تبولة</h3>
+            <span class="price">٢٢ ر.س</span>
+          </div>
+          <p class="desc">بقدونس طازج، طماطم، برغل وليمون.</p>
+        </article>
+        <article class="item">
+          <div class="item-head">
+            <h3>فتوش</h3>
+            <span class="price">٢٤ ر.س</span>
+          </div>
+          <p class="desc">خضار موسمية مع خبز محمص ودبس الرمان.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="menu-section" data-category="mains">
+      <h2 class="section-title">الأطباق الرئيسية</h2>
+      <div class="items-grid">
+        <article class="item">
+          <div class="item-head">
+            <h3>مندي لحم</h3>
+            <span class="price">٦٥ ر.س</span>
+          </div>
+          <p class="desc">أرز بسمتي مع لحم مطهو ببطء على الطريقة التقليدية.</p>
+        </article>
+        <article class="item">
+          <div class="item-head">
+            <h3>كبسة دجاج</h3>
+            <span class="price">٤٥ ر.س</span>
+          </div>
+          <p class="desc">أرز بهارات خاصة مع دجاج مشوي وصلصة الطماطم.</p>
+        </article>
+        <article class="item">
+          <div class="item-head">
+            <h3>مقلوبة</h3>
+            <span class="price">٥٥ ر.س</span>
+          </div>
+          <p class="desc">أرز بالخضار المحمرة واللحم، طبق شامي أصيل.</p>
+        </article>
+        <article class="item">
+          <div class="item-head">
+            <h3>منسف</h3>
+            <span class="price">٧٠ ر.س</span>
+          </div>
+          <p class="desc">لحم ضأن مطبوخ باللبن الجميد مع الأرز واللوز.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="menu-section" data-category="grills">
+      <h2 class="section-title">المشاوي</h2>
+      <div class="items-grid">
+        <article class="item">
+          <div class="item-head">
+            <h3>شيش طاووق</h3>
+            <span class="price">٤٨ ر.س</span>
+          </div>
+          <p class="desc">قطع دجاج متبلة بالثوم والليمون مشوية على الفحم.</p>
+        </article>
+        <article class="item">
+          <div class="item-head">
+            <h3>كباب لحم</h3>
+            <span class="price">٥٨ ر.س</span>
+          </div>
+          <p class="desc">لحم مفروم متبل بالبقدونس والبصل مشوي طازج.</p>
+        </article>
+        <article class="item">
+          <div class="item-head">
+            <h3>ريش غنم</h3>
+            <span class="price">٨٥ ر.س</span>
+          </div>
+          <p class="desc">ريش مشوية مع بهارات خاصة وصوص مميز.</p>
+        </article>
+        <article class="item">
+          <div class="item-head">
+            <h3>مشاوي مشكلة</h3>
+            <span class="price">٩٥ ر.س</span>
+          </div>
+          <p class="desc">تشكيلة من أفضل أنواع المشاوي لشخصين.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="menu-section" data-category="desserts">
+      <h2 class="section-title">الحلويات</h2>
+      <div class="items-grid">
+        <article class="item">
+          <div class="item-head">
+            <h3>كنافة بالجبن</h3>
+            <span class="price">٢٨ ر.س</span>
+          </div>
+          <p class="desc">كنافة ناعمة بالجبنة مع القطر والفستق الحلبي.</p>
+        </article>
+        <article class="item">
+          <div class="item-head">
+            <h3>أم علي</h3>
+            <span class="price">٢٥ ر.س</span>
+          </div>
+          <p class="desc">حلوى شرقية دافئة بالحليب والمكسرات.</p>
+        </article>
+        <article class="item">
+          <div class="item-head">
+            <h3>بقلاوة</h3>
+            <span class="price">٢٢ ر.س</span>
+          </div>
+          <p class="desc">طبقات رقيقة محشوة بالفستق ومغمورة بالقطر.</p>
+        </article>
+        <article class="item">
+          <div class="item-head">
+            <h3>مهلبية</h3>
+            <span class="price">١٨ ر.س</span>
+          </div>
+          <p class="desc">حلوى باردة بماء الورد والفستق.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="menu-section" data-category="drinks">
+      <h2 class="section-title">المشروبات</h2>
+      <div class="items-grid">
+        <article class="item">
+          <div class="item-head">
+            <h3>شاي بالنعناع</h3>
+            <span class="price">١٠ ر.س</span>
+          </div>
+          <p class="desc">شاي أحمر مع أوراق نعناع طازجة.</p>
+        </article>
+        <article class="item">
+          <div class="item-head">
+            <h3>قهوة عربية</h3>
+            <span class="price">١٢ ر.س</span>
+          </div>
+          <p class="desc">قهوة عربية بالهيل مقدمة مع التمر.</p>
+        </article>
+        <article class="item">
+          <div class="item-head">
+            <h3>عصير ليمون نعناع</h3>
+            <span class="price">١٥ ر.س</span>
+          </div>
+          <p class="desc">مشروب منعش يجمع بين الليمون والنعناع.</p>
+        </article>
+        <article class="item">
+          <div class="item-head">
+            <h3>كركديه</h3>
+            <span class="price">١٢ ر.س</span>
+          </div>
+          <p class="desc">مشروب بارد من زهور الكركديه الطبيعية.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>مطعم الأصالة &middot; مفتوح يومياً من ١٢ ظهراً حتى ١٢ ليلاً</p>
+    <p class="phone">للحجز: ٩٢٠٠٠٠٠٠٠</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
